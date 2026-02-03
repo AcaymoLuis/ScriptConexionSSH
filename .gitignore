@@ -1,0 +1,27 @@
+# Claves privadas (MUY IMPORTANTE)
+*.pem
+*.key
+*.ppk
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Historiales
+*.history
+
+# Backups
+*~
+*.bak
